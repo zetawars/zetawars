@@ -1,6 +1,6 @@
 #  Zawar Mahmood (zetawars)
 
-**Senior Fullstack Developer - Team Lead (Javascript and C#)**
+**Senior Software Engineer - Team Lead (Javascript and C#)**
 
 I'm a software engingger with 10+ years of industry experience in Web / Cloud technologies like Angular/Vue/React, ASP.NET/.NET Core/.NET 5&6, Blazor, Bootstrap, HTML, ASP.NET MVC, APIs, JavaScript, Typescript, Databases, Web Scrapping, Automation, Microservices, Azure, Serverless, microservices, DevOps etc.
 
